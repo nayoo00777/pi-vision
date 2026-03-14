@@ -1,0 +1,5 @@
+{
+  "name": "π Vision",
+  "description": "A computer vision app that renders your face using the digits of Pi with dynamic coloring.",
+  "requestFramePermissions": ["camera"]
+}
